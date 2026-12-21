@@ -23,7 +23,7 @@ jobs:
     env:
       BUNDLE_VAR_git_folder: ${{ secrets.DATABRICKS_GIT_FOLDER }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: databricks/setup-cli@v1.25.0
       - name: Mask the workspace user name
         run: |
@@ -44,7 +44,7 @@ jobs:
     env:
       BUNDLE_VAR_git_folder: ${{ secrets.DATABRICKS_GIT_FOLDER_PROD }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: databricks/setup-cli@v1.25.0
       - name: Mask the workspace user name
         run: |
